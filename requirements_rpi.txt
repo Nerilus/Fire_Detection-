@@ -1,0 +1,6 @@
+# Dependances minimales pour Raspberry Pi 3
+# Installation : pip install -r requirements_rpi.txt
+tflite-runtime>=2.14.0
+numpy>=1.26.0
+Pillow>=10.0.0
+flask>=3.0.0
