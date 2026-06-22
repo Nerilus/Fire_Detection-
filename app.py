@@ -13,6 +13,7 @@ app = Flask(__name__)
 app.config["MAX_CONTENT_LENGTH"] = 16 * 1024 * 1024  # 16 Mo max
 
 MODEL_PATH = "fire_model.keras"
+
 ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "bmp", "webp", "gif"}
 
 # Mapping des classes (flow_from_directory, ordre alphabetique)
